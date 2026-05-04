@@ -1,3 +1,6 @@
+#  SPDX-License-Identifier: Apache License 2.0 
+# Copyright (c) 2026 Olivery
+
 #!/bin/bash
 USER="{username}"
 MESSAGE="Your session will be logged out in 60 seconds, please save your work!"

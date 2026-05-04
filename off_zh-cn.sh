@@ -1,3 +1,6 @@
+#  SPDX-License-Identifier: Apache License 2.0 
+# Copyright (c) 2026 Oliver
+
 #!/bin/bash
 USER="{username}"
 MESSAGE="您的会话将在60秒后注销，请保存工作！"
